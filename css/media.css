@@ -1,0 +1,423 @@
+@media only screen and (max-width: 1200px){
+    .searchbar{
+        margin-left: 16px;
+    }
+    .fourthcontainerrowone{
+        gap: 16px;
+    }
+    .fourthcontainer .price{
+        font-size: 13px;
+        padding-left: 8px;
+    }
+    .fourthcontainer .add{
+        font-size: 13px;
+        padding: 5px 7px;
+        margin-right: 6px;
+    }
+    .fourthcontainer .nameofproduct,
+    .fourthcontainer .quantity,
+    .fourthcontainer .quantity2{
+        padding-left: 8px;
+    }
+    .foot{
+        padding: 0 15px;
+        justify-content: space-between;
+    }
+    .firstli, .year{
+        margin-left: 0;
+    }
+    .line2, .line4{
+        margin-left: 16px;
+    }
+    .social i{
+        font-size: 28px;
+        margin-left: 8px;
+    }
+}
+
+@media only screen and (max-width:768px){
+    .rightitems{
+        display: none;
+    }
+    header{
+        max-width: 100%;
+        position: sticky;
+        top: 0;
+    }
+    .navbar{
+        padding: 0 12px;
+        min-height: 62px;
+        border: none;
+        max-width: 100%;
+        /* background-color: aqua; */
+    }
+    .logo{
+        display: none;
+    }
+    .navbaraddress{
+        align-items: flex-start;
+        min-width: 0;
+        margin-left: 0;
+        /* background-color: rgb(27, 251, 23); */
+        max-width: 82%;
+     
+    }
+    .navbaraddress h3{
+        margin-left: 0;
+        font-size: 18px;
+    }
+    .navbaraddress p{
+        margin-left: 0;
+        font-size: 13px;
+    }
+    .searchbar{
+        display: none;
+    }
+    .usericon{
+        margin-left: auto;
+        display: block;
+
+
+        font-size: 30px;
+        /* background-color: blue; */
+    }
+    .searchbartab{
+        min-height: 60px;
+        padding: 0 12px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .searchbartab .searchbartab{
+        flex: 1;
+        min-width: 0;
+        padding: 0;
+    }
+    .inputsearchtab{
+        flex: 1;
+        min-width: 0;
+    }
+    .imginshopbystore{
+        flex: 1;
+        max-width: 23%;
+        min-width: 0;
+    }
+    .tabcontaineritems .quantity, .tabcontaineritems .quantity2{
+        margin-top: 10px;
+        padding-left: 8px;
+    }
+    .tabcontaineritems .price{
+        padding-left: 8px;
+    }
+    .icontab{
+    height: 49px;
+    min-width: 45px;
+    padding-top: 8px;
+    padding-left: 10px;
+    font-size: 22px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    background-color: rgb(248, 248, 248);
+    font-weight: 400;
+    border-top: 1px solid rgba(128, 128, 128, 0.545);
+    border-bottom: 1px solid rgba(128, 128, 128, 0.545);
+    border-left: 1px solid rgba(128, 128, 128, 0.545);
+    }
+    .inputsearchtab input{
+        max-width: 100%;
+      height:49px;
+      width: 100%;
+      border-top-right-radius: 10px;
+      border-bottom-right-radius: 10px;
+      outline: none;
+      border: none;
+      background-color: rgb(248, 248, 248);
+      cursor: text;
+      border-top: 1px solid rgba(128, 128, 128, 0.545);
+      border-right:1px solid rgba(128, 128, 128, 0.545) ;
+      border-bottom: 1px solid rgba(128, 128, 128, 0.545);
+}
+.firstcontainer{
+    display: none;
+}
+.secondcontainer{
+    display: none;
+}
+.thirdcontainer{
+    display: none;
+}
+.fourthcontainer{
+    display: none;
+}
+.foot{
+    display: none;
+}
+.social{
+    display: none;
+}
+.last{
+    display: none;
+}
+.firstdivtabhead{
+    /* background-color: aqua; */
+    min-height: 30px;
+    margin-top: 20px;
+    font-size: 17px;
+    color: #1F1F1F;
+    font-weight: 800;
+    padding-left: 15px;
+}
+.itemssingle{
+    flex: 1;
+    min-width: 0;
+    background-color:rgb(229 243 243);
+    height: 90px;
+    max-width: 23%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.tabfirstsec{
+    display: block;
+}
+.varietyitems{
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 0 12px;
+    /* background-color: aqua; */
+    width: 100%;
+    height: 105px;
+    display: flex;
+    
+}
+.itemssingle img{
+    max-width: 100%;
+    max-height: 100%;
+}
+.textvarietyitems{
+    padding: 0 12px;
+    gap: 8px;
+    /* background-color: rgb(218, 218, 255); */
+    min-height: 24px;
+    display: flex;
+    justify-content: space-between;
+}
+.firsttaxt{
+    text-align: center;
+    flex: 1;
+    min-width: 0;
+    /* background-color: rgb(20, 122, 212); */
+    display: flex;
+    max-width: 23%;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 800;
+}
+.shopbystore{
+    /* background-color: aqua; */
+    height: 72px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.imginshopbystore img{
+  max-height: 72px;
+  max-width: 100%;
+  border-radius: 10px;
+}
+.tabcontaineritems{
+    display: block;
+    
+}
+.headingofprointab{
+    gap: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-top: 28px;
+    /* background-color: aqua; */
+
+}
+.headingofprointab h2{
+    font-size: 18px;
+}
+.headingofprointab p{
+    font-size: 16px;
+    font-weight: 700;
+    color: forestgreen;
+}
+.firstcardrowonetab{
+    flex: 1;
+    /* background-color: aqua; */
+
+    min-width: 0;
+
+}
+.imgcardtab img{
+    object-fit: contain;
+    height: 220px;
+    /* background-color: blue; */
+    border: 1px solid rgba(186, 186, 186, 0.603);
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.fourthcontainerrowonetab{
+    padding: 0 12px 10px;
+    gap: 10px;
+    display: flex;
+}
+.nameofproduct{
+    padding-left: 8px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.bottomlastsecond{
+    display: block;
+     margin-top: 30px;
+}
+.bottomlastsecond img{
+    width: 100%;
+}
+.lastimg{
+    display: block;
+}
+.lastimg img{
+    width: 100%;
+}
+.priceandadd{
+    margin-top: 14px;
+    /* background-color: aqua; */
+
+}
+.add{
+    cursor: pointer;
+
+}
+.cooking-ideas-sec {
+    display: block;
+    margin-top: 25px;
+    padding: 0 15px;
+}
+
+.cooking-header{
+    gap: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+
+    margin-top: 25px;
+    /* background-color: aqua; */
+}
+
+.cooking-header h2 {
+    font-size: 18px;
+    font-weight: 800;
+    color: #1F1F1F;
+}
+
+.cooking-header p {
+    font-size: 15px;
+    font-weight: 700;
+    color: rgb(49, 134, 22);
+    cursor: pointer;
+   
+}
+
+.cooking-cards-row{
+    display: flex;
+    gap: 12px;
+
+    max-width: 100%;
+}
+
+
+.cooking-card {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+    cursor: pointer;
+}
+
+.cooking-card img {
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+
+.cooking-card p {
+    margin-top: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #1F1F1F;
+    line-height: 1.25;
+}
+}
+
+@media only screen and (max-width:440px){
+    .navbaraddress h3{
+        font-size: 16px;
+    }
+    .inputsearchtab input, .icontab{
+        height: 38px;
+    }
+    .icontab{
+        font-size: 16px;
+    }
+    .firsttaxt{
+        font-size: 10px;
+    }
+    .varietyitems{
+        height: 75px;
+    }
+    .itemssingle{
+        height: 65px;
+    }
+    .shopbystore{
+        height: 55px;
+    }
+    .imginshopbystore img{
+        max-height: 50px;
+    }
+    .fourthcontainerrowonetab{
+        gap: 6px;
+        padding: 0 8px 10px;
+    }
+    .firstcardrowonetab .mins{
+        margin-left: 4px;
+    }
+    .firstcardrowonetab .nameofproduct,
+    .firstcardrowonetab .quantity,
+    .firstcardrowonetab .quantity2,
+    .firstcardrowonetab .price{
+        padding-left: 4px;
+    }
+    .firstcardrowonetab .price{
+        font-size: 12px;
+    }
+    .imgcardtab img{
+        height: 150px;
+    }
+    .nameofproduct{
+        font-size: 12px;
+    }
+    .add{
+        padding: 5px 4px;
+        margin-right: 4px;
+        font-size: 11px;
+    }
+    .cooking-ideas-sec{
+        display: none;
+    }
+}
